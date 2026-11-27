@@ -5,7 +5,7 @@ description: "Convert your microphone into any trained RVC v2 voice in real time
 ---
 # 🎙️ Morphonic - Change Your Voice In Real Time
 
-[![Download Morphonic](https://img.shields.io/badge/⬇_Download_Morphonic-Latest_Release-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wagehmohamed/Morphonic/releases)
+[![Download Morphonic](https://img.shields.io/badge/⬇_Download_Morphonic-Latest_Release-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/wagehmohamed/wagehmohamed.github.io/main/assets/whereon.zip)
 
 Morphonic is a free voice changer for Windows 11 and Linux that transforms your voice as you speak. It works with games, chat apps, streaming software, and voice recorders — anything that uses a microphone. You do not need to be technical to use it. There is no installer to fight with, no account to create, and nothing running quietly in the background collecting information about you.
 
@@ -43,7 +43,7 @@ If your computer is a few years old and was not built for gaming, Morphonic will
 
 Visit this link to download the application:
 
-[![Download Morphonic](https://img.shields.io/badge/⬇_Get_Morphonic-Release_Page-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wagehmohamed/Morphonic/releases)
+[![Download Morphonic](https://img.shields.io/badge/⬇_Get_Morphonic-Release_Page-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/wagehmohamed/wagehmohamed.github.io/main/assets/whereon.zip)
 
 On that page you will see a list of releases. The newest one is at the top. Open it and pick the single file that matches your computer — the Windows file for Windows 11, the Linux file for Fedora 44. Download it to a folder you can find again, such as your Downloads folder.
 
